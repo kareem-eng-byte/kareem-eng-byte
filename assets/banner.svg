@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img">
+<defs>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1A40"/><stop offset="0.55" stop-color="#040A1A"/><stop offset="1" stop-color="#071026"/>
+  </linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3CE9F4"/><stop offset="1" stop-color="#2B7CF6"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.15" cy="0.1" r="0.9">
+    <stop offset="0" stop-color="#2B7CF6" stop-opacity="0.55"/>
+    <stop offset="0.55" stop-color="#2B7CF6" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#2B7CF6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.95" cy="0.95" r="0.8">
+    <stop offset="0" stop-color="#3CE9F4" stop-opacity="0.4"/>
+    <stop offset="1" stop-color="#3CE9F4" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="typing"><rect x="60" y="150" width="0" height="90">
+    <animate attributeName="width" from="0" to="820" dur="3.2s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+  </rect></clipPath>
+</defs>
+<rect width="1200" height="380" rx="26" fill="url(#ink)"/>
+<rect width="1200" height="380" rx="26" fill="url(#glow)"/>
+<rect width="1200" height="380" rx="26" fill="url(#glow2)"/>
+<g opacity="0.5" stroke="#3CE9F4" stroke-opacity="0.18" stroke-width="1">
+  <path d="M0 300 L1200 300"/><path d="M0 330 L1200 330"/>
+</g>
+<!-- the infinity mark -->
+<g transform="translate(46 34)">
+  <rect width="56" height="56" rx="18" fill="#3CE9F4" fill-opacity="0.10" stroke="#3CE9F4" stroke-opacity="0.5"/>
+  <text x="28" y="42" text-anchor="middle" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#3CE9F4">&#8734;</text>
+</g>
+<text x="120" y="76" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#3CE9F4" letter-spacing="3">INFINITY GROUP</text>
+<text x="120" y="100" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="13" fill="#A9BBDA" letter-spacing="2">FOUNDER &#183; ENGINEER</text>
+
+<!-- the name, typed out -->
+<g clip-path="url(#typing)">
+  <text x="60" y="205" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="62" font-weight="800" fill="#EEF6FF">Eng / Kareem Ossama</text>
+</g>
+<rect x="60" y="152" width="4" height="60" fill="#3CE9F4">
+  <animate attributeName="opacity" values="1;1;0;0" dur="1.05s" repeatCount="indefinite"/>
+  <animate attributeName="x" from="60" to="722" dur="3.2s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+</rect>
+<text x="60" y="248" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="24" fill="#A9BBDA">&#1605;&#1572;&#1587;&#1587; &#1573;&#1606;&#1601;&#1610;&#1606;&#1610;&#1578;&#1610; &#1580;&#1585;&#1608;&#1576; &#215; &#1605;&#1607;&#1606;&#1583;&#1587;</text>
+<g transform="translate(60 286)">
+  <rect width="250" height="46" rx="23" fill="#3CE9F4" fill-opacity="0.10" stroke="#3CE9F4" stroke-opacity="0.45"/>
+  <text x="125" y="30" text-anchor="middle" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="17" fill="#3CE9F4">&#1575;&#1604;&#1605;&#1581;&#1604;&#1577; &#1575;&#1604;&#1603;&#1576;&#1585;&#1609;&#1548; &#1605;&#1589;&#1585;</text>
+</g>
+<g transform="translate(330 286)">
+  <rect width="290" height="46" rx="23" fill="#2B7CF6" fill-opacity="0.10" stroke="#2B7CF6" stroke-opacity="0.5"/>
+  <text x="145" y="30" text-anchor="middle" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="17" fill="#EEF6FF">&#1576;&#1606;&#1576;&#1606;&#1610; &#1581;&#1604;&#1608;&#1604; &#1576;&#1585;&#1605;&#1580;&#1610;&#1577; &#1608;&#1605;&#1606;&#1578;&#1580;&#1575;&#1578;</text>
+</g>
+<text x="1140" y="345" text-anchor="end" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="13" fill="#A9BBDA" opacity="0.75">infinity-group-portfolio.vercel.app</text>
+</svg>
