@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="assets/stats.svg" alt="أرقام حقيقية: ٤ مشاريع، ٣ مستودعات عامة، ٦ مجالات" width="100%" />
+<img src="assets/stats-v2.svg" alt="أرقام حقيقية: ٤ مشاريع، ٣ مستودعات عامة، ٦ مجالات" width="100%" />
 
 </div>
 
