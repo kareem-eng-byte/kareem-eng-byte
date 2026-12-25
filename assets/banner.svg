@@ -15,7 +15,7 @@
     <stop offset="0" stop-color="#3CE9F4" stop-opacity="0.4"/>
     <stop offset="1" stop-color="#3CE9F4" stop-opacity="0"/>
   </radialGradient>
-  <clipPath id="typing"><rect x="60" y="150" width="0" height="90">
+  <clipPath id="typing"><rect x="60" y="150" width="820" height="90">
     <animate attributeName="width" from="0" to="820" dur="3.2s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
   </rect></clipPath>
 </defs>
@@ -37,7 +37,7 @@
 <g clip-path="url(#typing)">
   <text x="60" y="205" font-family="Alexandria, 'SF Arabic', Tahoma, 'Segoe UI', sans-serif" font-size="62" font-weight="800" fill="#EEF6FF">Eng / Kareem Ossama</text>
 </g>
-<rect x="60" y="152" width="4" height="60" fill="#3CE9F4">
+<rect x="722" y="152" width="4" height="60" fill="#3CE9F4">
   <animate attributeName="opacity" values="1;1;0;0" dur="1.05s" repeatCount="indefinite"/>
   <animate attributeName="x" from="60" to="722" dur="3.2s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
 </rect>
